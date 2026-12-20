@@ -12,6 +12,8 @@
 
 ## 在 Codex 里安装
 
+如果只想先试效果、暂不下载完整文件夹（含 `references/`）或配置本地目录，也可以先[在线试跑南鸢·人像角色设定师工作流](https://socialistic.ai/zh/skill/nuyoah-portrait-character-designer-46afa7?utm_source=github&utm_medium=readme&utm_campaign=20261204-character-design-tools&utm_content=hyperlink)（默认输出分层中文提示词，生图需宿主图像能力或复制到外部生图工具）。
+
 将下面这段话发给有本地文件能力的 Codex：
 
 ```text
